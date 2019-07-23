@@ -43,3 +43,4 @@ Decrease lives by 1 Display the score. If lives reach 0 then display game over s
 Until user clicks the ‘Quit’ button or game is over.
 
 ### Initial Game Design
+![](https://github.com/LukeArnoldHoonCartel/Drift_King/blob/master/Drift%20King.png)
